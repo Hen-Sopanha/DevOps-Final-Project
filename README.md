@@ -1,3 +1,20 @@
-# DevOps-Final-Project
+# DevOps Final Project — Automated HTTPS Static Site Deployment (`tung.com`)
 
-Static website deployed over HTTPS on a VMware Linux server (`tung.com`) using Nginx, a self-signed TLS certificate (`/etc/ssl/certs/selfsigned.crt` and `/etc/ssl/private/selfsigned.key`), and a GitHub Actions self-hosted runner.
+A static web application (`frontend/`) deployed over HTTPS using **Nginx** and a **self-signed TLS certificate** on an **Ubuntu Linux virtual machine in VMware**, with automated **CI/CD** powered by **GitHub Actions** and a **self-hosted runner**.
+
+---
+
+## Repository Structure
+
+```text
+DevOps-Final-Project/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── .nginx_config/
+│   └── tung.com.conf
+├── frontend/
+│   ├── index.html
+│   ├── script.js
+│   └── style.css
+└── README.md
