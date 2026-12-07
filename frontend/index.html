@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hen Sopanha | About Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="logo">HS</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="avatar">HS</div>
+      <h1>Hi, I'm <span class="accent"> Hen Sopanha.</span></h1>
+      <p class="tagline" id="typed"></p>
+      <a href="#contact" class="btn">Get in touch</a>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I'm a curious developer who loves turning ideas into clean, useful things.
+        When I'm not coding, you'll find me exploring new places, trying out coffee
+        shops, or learning something new. Replace this text with your own story!
+      </p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <div class="skill">
+        <span>HTML &amp; CSS</span>
+        <div class="bar"><div class="fill" data-level="90"></div></div>
+      </div>
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar"><div class="fill" data-level="80"></div></div>
+      </div>
+      <div class="skill">
+        <span>Design</span>
+        <div class="bar"><div class="fill" data-level="70"></div></div>
+      </div>
+    </section>
+
+    <section id="interests" class="card">
+      <h2>Interests</h2>
+      <ul class="chips">
+        <li>📚 Reading</li>
+        <li>✈️ Travel</li>
+        <li>☕️ Coffee</li>
+        <li>🎧 Music</li>
+        <li>📷 Photography</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Let's connect!</p>
+      <p>
+        <a href="mailto:sopanhahen069@gmail.com">sopanhahen069@gmail.com</a> ·
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Hen Sopanha </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

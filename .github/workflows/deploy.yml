@@ -1,0 +1,33 @@
+name: Deploy Static Website
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate frontend files exist
+        run: |
+          test -f frontend/index.html
+          test -f frontend/style.css
+          test -f frontend/script.js
+
+      - name: Deploy website files to Nginx root
+        run: |
+          sudo rsync -av --delete frontend/ /var/www/tung.com/
+
+      - name: Update Nginx configuration and reload
+        run: |
+          sudo cp .nginx_config/tung.com.conf /etc/nginx/sites-available/tung.com
+          sudo nginx -t
+          sudo systemctl reload nginx
+
+      - name: Verify HTTPS endpoint
+        run: |
+          curl -kfsI https://tung.com | head -n 1
